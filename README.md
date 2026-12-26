@@ -4,7 +4,7 @@
 
 <p>
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Financial-Business-Reporting?style=flat-square&color=gold" alt="GitHub Stars" />
+  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Financial-Business-Reporting?style=flat-square&color=gold" alt="GitHub_Stars" />
   <img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Financial-Business-Reporting?style=flat-square&color=blue" alt="Last Commit" />
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" />
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
@@ -61,60 +61,60 @@ This repository tracks the leading **SaaS/commercial platforms** and **open-sour
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (descending). Click any star badge to view its stargazers.*
+*Sorted by GitHub_Stars (descending). Click any Stars_Badge to view its stargazers.*
 
-- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Enterprise-grade open-source Business Intelligence and reporting platform offering 40+ visualization types, SQL Lab, RBAC/row-level security, scheduled email/Slack reports, and high-concurrency caching.
 
-- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite uniting double-entry accounting, multi-currency journals, analytic cost-center reporting, and native live spreadsheet cells linked to General Ledger balances.
 
-- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   User-friendly open-source BI and reporting platform empowering finance and business teams to build drill-down financial dashboards and schedule automated `.xlsx`, CSV, and PDF report subscriptions.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Comprehensive open-source ERP featuring built-in Trial Balance, Profit & Loss, Balance Sheet, Cash Flow, Accounts Receivable/Payable aging, multi-company consolidation, and tax compliance reports.
 
-- **[Redash (`getredash/redash`)](https://github.com/getredash/redash)** [![GitHub stars](https://img.shields.io/github/stars/getredash/redash?style=social&color=white)](https://github.com/getredash/redash/stargazers)  
+- **[Redash (`getredash/redash`)](https://github.com/getredash/redash)** [![GitHub_Stars](https://img.shields.io/github/stars/getredash/redash?style=social&color=white)](https://github.com/getredash/redash/stargazers)  
   Open-source SQL query and visualization platform enabling finance and data teams to connect to any database, build recurring financial KPI dashboards, and schedule automated alerts.
 
-- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub_Stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
   Leading open-source universal semantic layer and headless BI engine providing centralized financial KPI definitions, pre-aggregations, row-level security, and SQL/REST/GraphQL APIs.
 
-- **[Gotenberg (`gotenberg/gotenberg`)](https://github.com/gotenberg/gotenberg)** [![GitHub stars](https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white)](https://github.com/gotenberg/gotenberg/stargazers)  
+- **[Gotenberg (`gotenberg/gotenberg`)](https://github.com/gotenberg/gotenberg)** [![GitHub_Stars](https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white)](https://github.com/gotenberg/gotenberg/stargazers)  
   Docker-powered stateless API for converting HTML, Markdown, Word, and Excel financial documents into crisp, board-ready archival PDFs.
 
-- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
+- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub_Stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
   Modern open-source relational spreadsheet-database hybrid combining Excel-compatible and Python formulas, scenario modeling tables, granular ACLs, and dynamic financial reporting dashboards.
 
-- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Free, open-source online accounting software for small businesses featuring double-entry bookkeeping, expense tracking, invoicing, and cash-flow/P&L reporting.
 
-- **[WeasyPrint (`Kozea/WeasyPrint`)](https://github.com/Kozea/WeasyPrint)** [![GitHub stars](https://img.shields.io/github/stars/Kozea/WeasyPrint?style=social&color=white)](https://github.com/Kozea/WeasyPrint/stargazers)  
+- **[WeasyPrint (`Kozea/WeasyPrint`)](https://github.com/Kozea/WeasyPrint)** [![GitHub_Stars](https://img.shields.io/github/stars/Kozea/WeasyPrint?style=social&color=white)](https://github.com/Kozea/WeasyPrint/stargazers)  
   High-reliability open-source HTML/CSS-to-PDF rendering engine ideal for turning live web financial dashboards and Markdown management packs into pixel-perfect PDFs.
 
-- **[Evidence (`evidence-dev/evidence`)](https://github.com/evidence-dev/evidence)** [![GitHub stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
+- **[Evidence (`evidence-dev/evidence`)](https://github.com/evidence-dev/evidence)** [![GitHub_Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
   Flagship open-source Business Intelligence-as-Code framework building interactive, audit-ready financial management packs and board reports using Markdown and SQL over DuckDB, PostgreSQL, or Snowflake.
 
-- **[Lightdash (`lightdash/lightdash`)](https://github.com/lightdash/lightdash)** [![GitHub stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
+- **[Lightdash (`lightdash/lightdash`)](https://github.com/lightdash/lightdash)** [![GitHub_Stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
   Modern open-source Looker alternative built natively on `dbt`—exposing governed `dbt` semantic models, dimensions, and financial metrics as self-service BI explorations and scheduled reports.
 
-- **[hledger (`simonmichael/hledger`)](https://github.com/simonmichael/hledger)** [![GitHub stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
+- **[hledger (`simonmichael/hledger`)](https://github.com/simonmichael/hledger)** [![GitHub_Stars](https://img.shields.io/github/stars/simonmichael/hledger?style=social&color=white)](https://github.com/simonmichael/hledger/stargazers)  
   Robust, plain-text double-entry accounting system with CLI, TUI, and web interfaces for generating fast, auditable balance sheets, income statements, and cash-flow reports.
 
-- **[Bigcapital (`bigcapitalhq/bigcapital`)](https://github.com/bigcapitalhq/bigcapital)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+- **[Bigcapital (`bigcapitalhq/bigcapital`)](https://github.com/bigcapitalhq/bigcapital)** [![GitHub_Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
   Open-source core accounting and financial reporting platform built for modern businesses with automated double-entry ledgers, multi-currency support, and real-time financial statements.
 
-- **[xlwings (`xlwings/xlwings`)](https://github.com/xlwings/xlwings)** [![GitHub stars](https://img.shields.io/github/stars/xlwings/xlwings?style=social&color=white)](https://github.com/xlwings/xlwings/stargazers)  
+- **[xlwings (`xlwings/xlwings`)](https://github.com/xlwings/xlwings)** [![GitHub_Stars](https://img.shields.io/github/stars/xlwings/xlwings?style=social&color=white)](https://github.com/xlwings/xlwings/stargazers)  
   Essential open-source Python library bridging Microsoft Excel workbooks with live ERP/SQL databases and generating formatted multi-tab `.xlsx` board packs with dynamic formulas and charts.
 
-- **[Carbone (`carboneio/carbone`)](https://github.com/carboneio/carbone)** [![GitHub stars](https://img.shields.io/github/stars/carboneio/carbone?style=social&color=white)](https://github.com/carboneio/carbone/stargazers)  
+- **[Carbone (`carboneio/carbone`)](https://github.com/carboneio/carbone)** [![GitHub_Stars](https://img.shields.io/github/stars/carboneio/carbone?style=social&color=white)](https://github.com/carboneio/carbone/stargazers)  
   Enterprise-grade open-source template-based document generator converting JSON financial data into pixel-perfect PDF, DOCX, and XLSX statements and invoices.
 
-- **[JasperReports (`TIBCOSoftware/jasperreports`)](https://github.com/TIBCOSoftware/jasperreports)** [![GitHub stars](https://img.shields.io/github/stars/TIBCOSoftware/jasperreports?style=social&color=white)](https://github.com/TIBCOSoftware/jasperreports/stargazers)  
+- **[JasperReports (`TIBCOSoftware/jasperreports`)](https://github.com/TIBCOSoftware/jasperreports)** [![GitHub_Stars](https://img.shields.io/github/stars/TIBCOSoftware/jasperreports?style=social&color=white)](https://github.com/TIBCOSoftware/jasperreports/stargazers)  
   Battle-tested Java open-source paginated reporting engine for generating complex, pixel-perfect regulatory filings, bank statements, and enterprise financial reports.
 
-- **[Frappe Insights (`frappe/insights`)](https://github.com/frappe/insights)** [![GitHub stars](https://img.shields.io/github/stars/frappe/insights?style=social&color=white)](https://github.com/frappe/insights/stargazers)  
+- **[Frappe Insights (`frappe/insights`)](https://github.com/frappe/insights)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/insights?style=social&color=white)](https://github.com/frappe/insights/stargazers)  
   Modern open-source BI and visual query builder pairing natively with `ERPNext` and SQL databases to build drill-down P&L, cash-flow, aging receivable, and gross-margin reports.
 
 ---
