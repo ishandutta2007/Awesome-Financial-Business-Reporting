@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Intuit Reporting Engine (QuickBooks Online Advanced & Enterprise)](https://intuit.com)**  
-
-  Built-in cloud financial reporting and Spreadsheet Sync engine generating customizable P&L, Balance Sheet, Cash Flow, custom KPI scorecards, and live Excel-linked management reports.
-
-
-
-- **[Fathom](https://fathomhq.com)**  
-
-  Financial analysis, management reporting, cash-flow forecasting, and multi-entity consolidation platform integrating natively with Xero, QuickBooks, MYOB, and Excel spreadsheets.
-
-
-
-- **[Spotlight Reporting](https://spotlightreporting.com)**  
-
-  Cloud financial reporting, multi-entity consolidation, and three-way forecasting suite built for CFOs and accounting firms using Xero, QuickBooks, Sage, and custom executive board packs.
-
-
-
-- **[Jirav](https://jirav.com)**  
-
-  All-in-one FP&A and financial reporting software uniting driver-based financial modeling, workforce planning, three-statement reporting, and executive KPI dashboards.
-
-
-
-- **[Datarails](https://datarails.com)**  
-
-  Excel-native FP&A and financial reporting solution automating ERP/CRM data consolidation, variance analysis, and interactive web dashboards while preserving native Excel models.
-
-
-
-- **[Vena Solutions](https://venasolutions.com)**  
-
-  Complete financial reporting and FP&A platform combining a native Microsoft Excel interface with a centralized OLAP database, workflow approvals, and audit-ready management reports.
-
-
-
-- **[Cube Cloud](https://cube.dev)**  
-
-  Universal semantic layer and FP&A reporting hub featuring native Excel and Google Sheets add-ins (`Cube for Excel`) that sync governed warehouse metrics and dimensional rollups bi-directionally.
-
-
-
-- **[Mosaic (Strategic Finance / HiBob FP&A)](https://mosaic.tech)**  
-
-  Strategic finance platform connecting ERP, CRM, HRIS, and billing data in real time to automate SaaS financial metrics, headcount reporting, and board-ready cash-flow packs.
-
-
-
-- **[Syft Analytics (by Xero)](https://syftanalytics.com)**  
-
-  Interactive financial reporting, multi-currency consolidation, and benchmarking platform transforming Xero, QuickBooks, and Sage ledger data into visual management reports.
-
-
-
-- **[Reach Reporting](https://reachreporting.com)**  
-
-  Visual financial reporting and automated live-data dashboard software enabling accountants and CFOs to build custom multi-entity financial statements and client report packs.
+| Product | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Intuit Reporting Engine (QuickBooks Online Advanced & Enterprise)](https://intuit.com)** | Built-in cloud financial reporting and Spreadsheet Sync engine generating customizable P&L, Balance Sheet, Cash Flow, custom KPI scorecards, and live Excel-linked management reports. | **$340/month** (QuickBooks Online Advanced standard list price) | **30-day free trial** (full Advanced features; no permanent free tier) |
+| **[Fathom](https://fathomhq.com)** | Financial analysis, management reporting, cash-flow forecasting, and multi-entity consolidation platform integrating natively with Xero, QuickBooks, MYOB, and Excel spreadsheets. | **$59/month** (Starter tier, 1 company file) | **14-day free trial** (no permanent free tier) |
+| **[Spotlight Reporting](https://spotlightreporting.com)** | Cloud financial reporting, multi-entity consolidation, and three-way forecasting suite built for CFOs and accounting firms using Xero, QuickBooks, Sage, and custom executive board packs. | **$75/month** (Business plan, 1 organization) | **14-day free trial** (no credit card required; no permanent free tier) |
+| **[Jirav](https://jirav.com)** | All-in-one FP&A and financial reporting software uniting driver-based financial modeling, workforce planning, three-statement reporting, and executive KPI dashboards. | **$10,000/year** (Business Starter plan; ~$50–$150/month for accounting/advisory partner plans) | **No free trial or free tier** (guided demo/consultation only) |
+| **[Datarails](https://datarails.com)** | Excel-native FP&A and financial reporting solution automating ERP/CRM data consolidation, variance analysis, and interactive web dashboards while preserving native Excel models. | **~$6,000/year** (estimated entry-level/Professional starting tier; custom-quoted) | **No free trial or free tier** (tailored demo & proof-of-concept via sales) |
+| **[Vena Solutions](https://venasolutions.com)** | Complete financial reporting and FP&A platform combining a native Microsoft Excel interface with a centralized OLAP database, workflow approvals, and audit-ready management reports. | **~$30,000+/year** (quote-based Professional/Complete plans + $30k–$75k+ implementation) | **No free trial or free tier** (live product demo via sales) |
+| **[Cube Cloud](https://cube.dev)** | Universal semantic layer and FP&A reporting hub featuring native Excel and Google Sheets add-ins (`Cube for Excel`) that sync governed warehouse metrics and dimensional rollups bi-directionally. | **$40/developer/month** + ~$0.10/CCU (Starter plan) | **Free forever tier** (up to 2 single-instance deployments & capped monthly AI tokens; no credit card required) |
+| **[Mosaic (Strategic Finance / HiBob FP&A)](https://mosaic.tech)** | Strategic finance platform connecting ERP, CRM, HRIS, and billing data in real time to automate SaaS financial metrics, headcount reporting, and board-ready cash-flow packs. | **Custom-quoted** (bundled via HiBob / Bob Finance based on company headcount & modules) | **No free trial or free tier** (sales-led demo only) |
+| **[Syft Analytics (by Xero)](https://syftanalytics.com)** | Interactive financial reporting, multi-currency consolidation, and benchmarking platform transforming Xero, QuickBooks, and Sage ledger data into visual management reports. | **$19–$23/month** (single entity starting tier) | **14-day free trial** (no permanent free tier) |
+| **[Reach Reporting](https://reachreporting.com)** | Visual financial reporting and automated live-data dashboard software enabling accountants and CFOs to build custom multi-entity financial statements and client report packs. | **$149/month** (1 data connection, unlimited users) | **30-day free trial** (no credit card required; transitions to view-only free version after 30 days) |
 
 
 
