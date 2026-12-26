@@ -7,6 +7,7 @@
   <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Financial-Business-Reporting?style=flat-square&color=gold" alt="GitHub Stars" />
   <img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Financial-Business-Reporting?style=flat-square&color=blue" alt="Last Commit" />
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 </div>
@@ -121,3 +122,20 @@ This repository tracks the leading **SaaS/commercial platforms** and **open-sour
 ## 🤝 How to Contribute
 
 Contributions are welcome! Open a Pull Request to add or update SaaS platforms or open-source financial reporting projects. Please keep descriptions factual, include official links, and follow the existing table/list formatting.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Financial-Business-Reporting&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Financial-Business-Reporting&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Financial & Business Reporting**! If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your finance, FP&A, and BI engineering network
+- ☕ **Buying a coffee / Sponsoring** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
